@@ -2,45 +2,51 @@ import SwiftUI
 
 struct AboutView: View {
     var body: some View {
-        VStack(spacing: 24) {
-            Spacer()
+        ZStack {
+            // Confetti background (matches original)
+            ConfettiBackground()
+                .ignoresSafeArea()
 
-            Image(systemName: "book.closed.fill")
-                .font(.system(size: 72))
-                .foregroundStyle(.linearGradient(
-                    colors: [.coral, .newOrange],
-                    startPoint: .topLeading,
-                    endPoint: .bottomTrailing
-                ))
+            // Semi-transparent overlay for readability
+            Color(nsColor: .windowBackgroundColor)
+                .opacity(0.85)
+                .ignoresSafeArea()
 
-            Text("Algorithms & Data Structures")
-                .font(.largeTitle)
-                .fontWeight(.bold)
+            ScrollView {
+                VStack(spacing: 18) {
+                    // Welcome title (matches original: bold 32pt)
+                    Text("Welcome to the Algorithms & Data Structures!")
+                        .font(.system(size: 32, weight: .bold))
 
-            Text("A reference companion for the Swift Algorithm Club")
-                .font(.title3)
-                .foregroundStyle(.secondary)
-                .multilineTextAlignment(.center)
+                    // Description text (matches original AboutView content)
+                    Text("""
+                    Here you'll find implementations of popular algorithms and data structures in everyone's favorite new language Swift, with detailed explanations of how they work.
 
-            Divider()
-                .frame(width: 200)
+                    If you're a computer science student who needs to learn this stuff for exams -- or if you're a self-taught programmer who wants to brush up on the theory behind your craft -- you've come to the right place!
 
-            VStack(spacing: 8) {
-                Text("All content sourced from the open-source")
-                    .foregroundStyle(.secondary)
-                Link("Swift Algorithm Club on GitHub",
-                     destination: URL(string: "https://github.com/raywenderlich/swift-algorithm-club")!)
-                    .font(.body.weight(.medium))
+                    The goal of this project is to explain how algorithms work. The focus is on clarity and readability of the code, not on making a reusable library that you can drop into your own projects. That said, most of the code should be ready for production use but you may need to tweak it to fit into your own codebase.
+
+                    Code is compatible with Xcode 9 and Swift 4. We'll keep this updated with the latest version of Swift.
+
+                    Suggestions and contributions are welcome!
+                    """)
+
+                    Spacer()
+                        .frame(height: 12)
+
+                    // Donate / credit button with confetti (matches original ConfettiButton)
+                    ConfettiButtonView(title: "Who wrote this \u{1F525} app? \u{1F914}") {
+                        if let url = URL(string: "https://github.com/raywenderlich/swift-algorithm-club") {
+                            NSWorkspace.shared.open(url)
+                        }
+                    }
+                    .frame(maxWidth: 400)
+                }
+                .padding(.horizontal, 18)
+                .padding(.top, 36)
+                .padding(.bottom, 18)
             }
-
-            Spacer()
-
-            Text("Version 2.0")
-                .font(.caption)
-                .foregroundStyle(.tertiary)
-                .padding(.bottom, 24)
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
         .navigationTitle("About")
     }
 }

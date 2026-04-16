@@ -5,6 +5,7 @@ struct TopicItem: Identifiable, Hashable {
     let title: String
     let subtitle: String?
     let resourceUrl: String
+    var systemImage: String? = nil
 
     func hash(into hasher: inout Hasher) {
         hasher.combine(id)
@@ -20,6 +21,7 @@ struct TopicSection: Identifiable {
     let title: String
     let subtitle: String?
     let color: Color
+    var systemImage: String = "circle.fill"
     let items: [TopicItem]
 }
 

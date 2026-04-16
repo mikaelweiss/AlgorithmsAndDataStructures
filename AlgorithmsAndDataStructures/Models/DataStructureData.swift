@@ -18,6 +18,7 @@ enum DataStructureData {
         title: "Arrays",
         subtitle: nil,
         color: .amethyst,
+        systemImage: "square.grid.2x2.fill",
         items: [
             TopicItem(id: "ds-array2d", title: "Array 2D",
                       subtitle: "A two-dimensional array with fixed dimensions. Useful for board games.",
@@ -44,6 +45,7 @@ enum DataStructureData {
         title: "Queues",
         subtitle: nil,
         color: .newBlue,
+        systemImage: "arrow.right.circle.fill",
         items: [
             TopicItem(id: "ds-stack", title: "Stack",
                       subtitle: "Last-in, first-out!",
@@ -70,6 +72,7 @@ enum DataStructureData {
         title: "Lists",
         subtitle: nil,
         color: .coral,
+        systemImage: "list.bullet",
         items: [
             TopicItem(id: "ds-linked-list", title: "Linked List",
                       subtitle: "A sequence of data items connected through links. Covers both singly and doubly linked lists.",
@@ -87,6 +90,7 @@ enum DataStructureData {
         title: "Trees",
         subtitle: nil,
         color: .newYellow,
+        systemImage: "leaf.fill",
         items: [
             TopicItem(id: "ds-tree", title: "Tree",
                       subtitle: "A general-purpose tree structure.",
@@ -140,6 +144,7 @@ enum DataStructureData {
         title: "Hashes",
         subtitle: nil,
         color: .newGreen,
+        systemImage: "number",
         items: [
             TopicItem(id: "ds-hash-table", title: "Hash Table",
                       subtitle: "Allows you to store and retrieve objects by a key. This is how the dictionary type is usually implemented.",
@@ -157,6 +162,7 @@ enum DataStructureData {
         title: "Sets",
         subtitle: nil,
         color: .newLightBlue,
+        systemImage: "circle.grid.cross.fill",
         items: [
             TopicItem(id: "ds-bloom-filter", title: "Bloom Filter",
                       subtitle: "A constant-memory data structure that probabilistically tests whether an element is in a set.",
@@ -180,6 +186,7 @@ enum DataStructureData {
         title: "Graphs",
         subtitle: nil,
         color: .newPink,
+        systemImage: "point.3.connected.trianglepath.dotted",
         items: [
             TopicItem(id: "ds-graph", title: "Graph",
                       subtitle: nil,

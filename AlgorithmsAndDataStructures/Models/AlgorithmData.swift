@@ -20,36 +20,42 @@ enum AlgorithmData {
         title: "Introduction",
         subtitle: nil,
         color: .coral,
+        systemImage: "star.fill",
         items: [
             TopicItem(
                 id: "intro-what",
                 title: "What are algorithms and data structures?",
                 subtitle: "Pancakes!",
-                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/What%20are%20Algorithms.markdown"
+                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/What%20are%20Algorithms.markdown",
+                systemImage: "fork.knife"
             ),
             TopicItem(
                 id: "intro-why",
                 title: "Why learn algorithms?",
                 subtitle: "Worried this isn't your cup of tea? Then read this.",
-                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/Why%20Algorithms.markdown"
+                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/Why%20Algorithms.markdown",
+                systemImage: "questionmark.circle.fill"
             ),
             TopicItem(
                 id: "intro-bigo",
                 title: "Big-O notation",
                 subtitle: "We often say things like, \"This algorithm is O(n).\" If you don't know what that means, read this first.",
-                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/Big-O%20Notation.markdown"
+                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/Big-O%20Notation.markdown",
+                systemImage: "chart.line.uptrend.xyaxis"
             ),
             TopicItem(
                 id: "intro-design",
                 title: "Algorithm design techniques",
                 subtitle: "How do you create your own algorithms?",
-                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/Algorithm%20Design.markdown"
+                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/Algorithm%20Design.markdown",
+                systemImage: "function"
             ),
             TopicItem(
                 id: "intro-contribute",
                 title: "How to contribute",
                 subtitle: "Report an issue to leave feedback, or submit a pull request.",
-                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/.github/CONTRIBUTING.md"
+                resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/.github/CONTRIBUTING.md",
+                systemImage: "arrow.triangle.branch"
             ),
         ]
     )
@@ -61,6 +67,7 @@ enum AlgorithmData {
         title: "Getting Started",
         subtitle: "If you're new to algorithms and data structures, here are a few good ones to start out with:",
         color: .coral,
+        systemImage: "star.fill",
         items: [
             TopicItem(id: "gs-stack", title: "Stack", subtitle: nil,
                       resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/Stack/README.markdown"),
@@ -86,6 +93,7 @@ enum AlgorithmData {
         title: "Searching",
         subtitle: nil,
         color: .newGreen,
+        systemImage: "magnifyingglass",
         items: [
             TopicItem(id: "search-linear", title: "Linear Search",
                       subtitle: "Find an element in an array.",
@@ -115,6 +123,7 @@ enum AlgorithmData {
         title: "String Search",
         subtitle: nil,
         color: .amethyst,
+        systemImage: "textformat.abc",
         items: [
             TopicItem(id: "str-brute", title: "Brute Force String Search",
                       subtitle: "A naive method",
@@ -141,6 +150,7 @@ enum AlgorithmData {
         title: "Sorting",
         subtitle: "It's fun to see how sorting algorithms work, but in practice you'll almost never have to provide your own sorting routines. Swift's own sort() is more than up to the job. But if you're curious, read on...",
         color: .newOrange,
+        systemImage: "arrow.up.arrow.down",
         items: [
             TopicItem(id: "sort-selection", title: "Selection Sort", subtitle: nil,
                       resourceUrl: "https://raw.githubusercontent.com/raywenderlich/swift-algorithm-club/master/Selection%20Sort/README.markdown"),
@@ -172,6 +182,7 @@ enum AlgorithmData {
         title: "Compression",
         subtitle: nil,
         color: .newPink,
+        systemImage: "archivebox.fill",
         items: [
             TopicItem(id: "comp-rle", title: "Run Length Encoding",
                       subtitle: "Store repeated values as a single byte and a count.",
@@ -189,6 +200,7 @@ enum AlgorithmData {
         title: "Miscellaneous",
         subtitle: nil,
         color: .newBlue,
+        systemImage: "ellipsis.circle.fill",
         items: [
             TopicItem(id: "misc-shuffle", title: "Shuffle",
                       subtitle: "Randomly rearranges the contents of an array.",
@@ -215,6 +227,7 @@ enum AlgorithmData {
         title: "Math",
         subtitle: nil,
         color: .newYellow,
+        systemImage: "function",
         items: [
             TopicItem(id: "math-gcd", title: "Greatest Common Denominator",
                       subtitle: "Special bonus: the least common multiple.",
@@ -244,6 +257,7 @@ enum AlgorithmData {
         title: "Machine Learning",
         subtitle: nil,
         color: .newLightBlue,
+        systemImage: "brain",
         items: [
             TopicItem(id: "ml-kmeans", title: "K Means Clustering",
                       subtitle: "Unsupervised classifier that partitions data into k clusters",

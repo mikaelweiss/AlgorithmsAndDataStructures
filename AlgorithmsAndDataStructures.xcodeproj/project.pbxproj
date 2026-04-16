@@ -17,6 +17,13 @@
 		8A20010000000000000008 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A10010000000000000008 /* AboutView.swift */; };
 		8A20010000000000000009 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A10010000000000000009 /* AppColors.swift */; };
 		8A2001000000000000000A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8A1001000000000000000A /* Assets.xcassets */; };
+		8A2001000000000000000B /* AlgorithmsTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1001000000000000000D /* AlgorithmsTabView.swift */; };
+		8A2001000000000000000C /* DataStructuresTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1001000000000000000E /* DataStructuresTabView.swift */; };
+		8A2001000000000000000D /* PuzzlesTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1001000000000000000F /* PuzzlesTabView.swift */; };
+		8A2001000000000000000E /* CategoryTileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A10010000000000000010 /* CategoryTileView.swift */; };
+		8A2001000000000000000F /* CategoryDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A10010000000000000011 /* CategoryDetailSheet.swift */; };
+		8A20010000000000000010 /* ConfettiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A10010000000000000012 /* ConfettiView.swift */; };
+		8A20010000000000000011 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A10010000000000000013 /* OnboardingView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -32,6 +39,13 @@
 		8A1001000000000000000A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8A1001000000000000000B /* AlgorithmsAndDataStructures.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AlgorithmsAndDataStructures.entitlements; sourceTree = "<group>"; };
 		8A1001000000000000000C /* Algorithms & Data Structures.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Algorithms & Data Structures.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A1001000000000000000D /* AlgorithmsTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlgorithmsTabView.swift; sourceTree = "<group>"; };
+		8A1001000000000000000E /* DataStructuresTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStructuresTabView.swift; sourceTree = "<group>"; };
+		8A1001000000000000000F /* PuzzlesTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzlesTabView.swift; sourceTree = "<group>"; };
+		8A10010000000000000010 /* CategoryTileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryTileView.swift; sourceTree = "<group>"; };
+		8A10010000000000000011 /* CategoryDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryDetailSheet.swift; sourceTree = "<group>"; };
+		8A10010000000000000012 /* ConfettiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiView.swift; sourceTree = "<group>"; };
+		8A10010000000000000013 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -83,6 +97,13 @@
 			children = (
 				8A10010000000000000007 /* MarkdownDetailView.swift */,
 				8A10010000000000000008 /* AboutView.swift */,
+				8A1001000000000000000D /* AlgorithmsTabView.swift */,
+				8A1001000000000000000E /* DataStructuresTabView.swift */,
+				8A1001000000000000000F /* PuzzlesTabView.swift */,
+				8A10010000000000000010 /* CategoryTileView.swift */,
+				8A10010000000000000011 /* CategoryDetailSheet.swift */,
+				8A10010000000000000012 /* ConfettiView.swift */,
+				8A10010000000000000013 /* OnboardingView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -181,6 +202,13 @@
 				8A20010000000000000007 /* MarkdownDetailView.swift in Sources */,
 				8A20010000000000000008 /* AboutView.swift in Sources */,
 				8A20010000000000000009 /* AppColors.swift in Sources */,
+				8A2001000000000000000B /* AlgorithmsTabView.swift in Sources */,
+				8A2001000000000000000C /* DataStructuresTabView.swift in Sources */,
+				8A2001000000000000000D /* PuzzlesTabView.swift in Sources */,
+				8A2001000000000000000E /* CategoryTileView.swift in Sources */,
+				8A2001000000000000000F /* CategoryDetailSheet.swift in Sources */,
+				8A20010000000000000010 /* ConfettiView.swift in Sources */,
+				8A20010000000000000011 /* OnboardingView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
